@@ -1,0 +1,12 @@
+# Only the assistant and its runtime scripts belong on GitHub Pages.
+exclude:
+  - eval.html
+  - tests.js
+  - eval_v1.csv
+  - eval_v2.csv
+  - README.md
+  - DEVELOPMENT.md
+  - V2评估操作说明.md
+  - 提交前检查.txt
+  - knowledge.md
+  - seev-skill.md
